@@ -10,4 +10,12 @@ function subtract(a, b) {
   return a - b;
 }
 
-module.exports = { add, multiply, subtract };
+function divide(a, b) {
+  return a / b;
+}
+
+function refund(price, amount) {
+  return price - amount;
+}
+
+module.exports = { add, multiply, subtract, divide, refund };
