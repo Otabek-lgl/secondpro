@@ -18,4 +18,8 @@ function refund(price, amount) {
   return price - amount;
 }
 
-module.exports = { add, multiply, subtract, divide, refund };
+function discount(price, pct) {
+  return price - pct;
+}
+
+module.exports = { add, multiply, subtract, divide, refund, discount };
