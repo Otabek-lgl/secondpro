@@ -19,7 +19,7 @@ function refund(price, amount) {
 }
 
 function discount(price, pct) {
-  return price - pct;
+  return price - (price * pct / 100);
 }
 
 module.exports = { add, multiply, subtract, divide, refund, discount };
